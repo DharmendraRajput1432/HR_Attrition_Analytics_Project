@@ -74,7 +74,7 @@ Recommendations
 
 <p align="center">
 
-<img src="C:\download\Hr Analytics Dashboard image.png" width="100%">
+<img src="[C:\download\Hr Analytics Dashboard image.png](https://github.com/DharmendraRajput1432/HR_Attrition_Analytics_Project/blob/main/HR%20Analytics%20Dashboard%20image.png?raw=true)" width="100%">
 
 </p>
 
