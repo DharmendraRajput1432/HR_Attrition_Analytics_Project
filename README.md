@@ -74,7 +74,7 @@ Recommendations
 
 <p align="center">
 
-<img src="[C:\download\Hr Analytics Dashboard image.png]" width="100%">
+<img src="HR Analytics Dashboard image.png" width="100%">
 
 </p>
 
