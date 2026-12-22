@@ -10,7 +10,7 @@
 
 <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black">
 
-<img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white">
+<img src="https://img.shields.io/badge/MySQL-336791?style=for-the-badge&logo=postgresql&logoColor=white">
 
 <img src="https://img.shields.io/badge/DAX-0F6CBD?style=for-the-badge">
 
