@@ -126,3 +126,11 @@ Recommendations
 - Employees with **0–1 years** at the company showed the highest attrition.
 - The **26–35 age group** contributed the largest share of employee turnover.
 - Employees working overtime were more likely to leave the organization.
+
+✅ Conclusion
+
+The project shows a complete HR analytics workflow, from data preparation to an interactive dashboard with actionable recommendations.
+
+👤 Author
+
+Dharmendra Rajput 
